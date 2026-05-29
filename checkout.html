@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHECKOUT — VOID</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Ctext x='16' y='24' font-family='Arial' font-weight='bold' font-size='20' fill='white' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="top-nav__left">
+      <a href="home.html" class="top-nav__link" aria-label="Início">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      </a>
+      <a href="home.html#shop" class="top-nav__link" aria-label="Produtos">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M3 6h18M6 12h12M10 18h4"/></svg>
+      </a>
+    </div>
+    <div class="top-nav__right">
+      <a href="index.html" class="top-nav__link" aria-label="Usuário">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="cart.html" class="top-nav__link" aria-label="Carrinho">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+      </a>
+    </div>
+  </nav>
+
+  <main class="checkout-page">
+    <div class="checkout-page__panel checkout-page__panel--left">
+      <h1 class="checkout-page__title">CHECKOUT</h1>
+
+      <form class="checkout-form" onsubmit="event.preventDefault(); alert('Pedido finalizado com sucesso!');">
+        <div class="checkout-form__section">
+          <div class="checkout-form__section-title">Informações Pessoais</div>
+          <input type="text" class="checkout-form__input" placeholder="Nome completo" required>
+          <input type="email" class="checkout-form__input" placeholder="Email" required>
+          <div class="checkout-form__row">
+            <input type="text" class="checkout-form__input" placeholder="CPF" required>
+            <input type="text" class="checkout-form__input" placeholder="Telefone">
+          </div>
+        </div>
+
+          <div class="checkout-form__section">
+          <div class="checkout-form__section-title">Endereço de Entrega</div>
+          <div class="checkout-form__row">
+            <input type="text" id="cep" class="checkout-form__input" placeholder="CEP" required style="max-width:160px;" maxlength="9">
+            <input type="text" id="rua" class="checkout-form__input" placeholder="Rua" required readonly>
+          </div>
+          <div class="checkout-form__row">
+            <input type="text" id="numero" class="checkout-form__input" placeholder="Número" required style="max-width:120px;">
+            <input type="text" id="complemento" class="checkout-form__input" placeholder="Complemento">
+          </div>
+          <div class="checkout-form__row">
+            <input type="text" id="bairro" class="checkout-form__input" placeholder="Bairro" required>
+            <input type="text" id="cidade" class="checkout-form__input" placeholder="Cidade" required>
+            <input type="text" id="estado" class="checkout-form__input" placeholder="UF" required style="max-width:60px;" maxlength="2">
+          </div>
+        </div>
+
+        <div class="checkout-form__section">
+          <div class="checkout-form__section-title">Pagamento</div>
+          <label class="checkout-form__payment-option checkout-form__payment-option--active">
+            <input type="radio" name="payment" class="checkout-form__radio" checked>
+            <span class="checkout-form__payment-label">Cartão de Crédito</span>
+          </label>
+          <div class="checkout-form__row">
+            <input type="text" class="checkout-form__input" placeholder="Número do cartão" required>
+          </div>
+          <div class="checkout-form__row">
+            <input type="text" class="checkout-form__input" placeholder="Validade (MM/AA)" required>
+            <input type="text" class="checkout-form__input" placeholder="CVV" required>
+          </div>
+          <label class="checkout-form__payment-option">
+            <input type="radio" name="payment" class="checkout-form__radio">
+            <span class="checkout-form__payment-label">PIX</span>
+          </label>
+        </div>
+
+        <button type="submit" class="pill-btn pill-btn--solid checkout-form__submit">FINALIZAR PEDIDO</button>
+      </form>
+    </div>
+
+    <div class="checkout-page__panel checkout-page__panel--right">
+      <div class="checkout-summary">
+        <div class="checkout-summary__title">RESUMO DO PEDIDO</div>
+        <div class="checkout-summary__item">
+          <div class="checkout-summary__item-image">
+            <img src="assets/images/black-hoodie.png" alt="STENCIL BOY HOODIE">
+          </div>
+          <div>
+            <div class="checkout-summary__item-name">STENCIL BOY HOODIE</div>
+            <div class="checkout-summary__item-variant">G x 1</div>
+          </div>
+          <div class="checkout-summary__item-price">R$ 200,00</div>
+        </div>
+        <div class="checkout-summary__item">
+          <div class="checkout-summary__item-image">
+            <img src="assets/images/boxy-t-shirt.png" alt="MAD! BOXY T-SHIRT">
+          </div>
+          <div>
+            <div class="checkout-summary__item-name">MAD! BOXY T-SHIRT</div>
+            <div class="checkout-summary__item-variant">M x 2</div>
+          </div>
+          <div class="checkout-summary__item-price">R$ 180,00</div>
+        </div>
+        <div class="checkout-summary__row">
+          <span>Subtotal</span>
+          <span>R$ 380,00</span>
+        </div>
+        <div class="checkout-summary__row">
+          <span>Frete</span>
+          <span>Calculado na entrega</span>
+        </div>
+        <div class="checkout-summary__row checkout-summary__row--total">
+          <span>Total</span>
+          <span>R$ 380,00</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
