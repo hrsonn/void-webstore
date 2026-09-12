@@ -76,7 +76,7 @@ Este projeto foi criado para demonstrar:
 
 | Home | Produto |
 |:---:|:---:|
-| ![Preview da home](./assets/images/home-preview.png) | ![Preview do produto](./assets/images/product-preview.png) |
+| ![Preview da home](./assets/images/home.png) | ![Preview do produto](./assets/images/product.png) |
 
 </div>
 
