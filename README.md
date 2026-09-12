@@ -11,7 +11,7 @@
 
 # V O I D
 
-### Less is everything.
+### Menos é tudo.
 
 <br>
 
@@ -19,40 +19,54 @@
 
 <br>
 
-[![Repository](https://img.shields.io/badge/repository-void--webstore-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://github.com/hrsonn/void-webstore)
+[![Repositório](https://img.shields.io/badge/reposit%C3%B3rio-void--webstore-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://github.com/hrsonn/void-webstore)
+[![Autor](https://img.shields.io/badge/autor-hrsonn-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://github.com/hrsonn)
+[![Licença](https://img.shields.io/badge/licen%C3%A7a-n%C3%A3o%20definida-0a0a0a?style=flat-square)](#licença)
 
-![HTML5](https://img.shields.io/badge/HTML5-minimal-black?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-monochrome-black?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-black?style=flat-square&logo=javascript)
+<br>
 
-![Dependencies](https://img.shields.io/badge/dependencies-0-black?style=flat-square)
-![Frameworks](https://img.shields.io/badge/frameworks-none-black?style=flat-square)
-![Status](https://img.shields.io/badge/status-active-black?style=flat-square)
+![HTML5](https://img.shields.io/badge/HTML5-minimalista-0a0a0a?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-monocrom%C3%A1tico-0a0a0a?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-0a0a0a?style=flat-square&logo=javascript&logoColor=white)
+![Depend%C3%AAncias](https://img.shields.io/badge/depend%C3%AAncias-0-0a0a0a?style=flat-square)
+![Frameworks](https://img.shields.io/badge/frameworks-nenhum-0a0a0a?style=flat-square)
+![Status](https://img.shields.io/badge/status-ativo-0a0a0a?style=flat-square)
 
 </div>
 
 ---
 
-## Overview
+<div align="center">
 
-VOID is an alternative streetwear webstore concept focused on minimalism, dark aesthetics, and immersive interaction design.
+**[Visão Geral](#visão-geral)** · **[Propósito](#propósito)** · **[Preview](#preview)** · **[Funcionalidades](#funcionalidades)** · **[Stack](#stack)** · **[Design System](#design-system)** · **[Estrutura](#estrutura-do-projeto)** · **[Como Rodar](#como-rodar)** · **[Roadmap](#próximos-passos)**
 
-Built entirely with vanilla technologies, the project explores how far a modern e-commerce experience can go without frameworks, libraries, or dependencies.
-
-The visual direction follows a monochrome identity:
-oversized silhouettes, restrained typography, sharp spacing, and interface reduction.
+</div>
 
 ---
 
-## Purpose
+## Visão Geral
 
-This project was created to demonstrate:
+**VOID** é um conceito alternativo de loja virtual de streetwear focado em minimalismo, estética escura e design de interação imersivo.
 
-- Strong front-end fundamentals
-- UI/UX consistency without frameworks
-- Clean architecture using pure HTML, CSS, and JavaScript
-- Minimalist interaction design
-- High visual identity with low technical overhead
+Construído inteiramente com tecnologias vanilla, o projeto explora até onde uma experiência de e-commerce moderna pode ir sem frameworks, bibliotecas ou dependências.
+
+A direção visual segue uma identidade monocromática — silhuetas ampliadas, tipografia contida, espaçamento preciso e redução de interface.
+
+<br>
+
+> Sem frameworks. Sem ruído. Só VOID.
+
+---
+
+## Propósito
+
+Este projeto foi criado para demonstrar:
+
+- Fundamentos sólidos de front-end
+- Consistência de UI/UX sem frameworks
+- Arquitetura limpa usando HTML, CSS e JavaScript puros
+- Design de interação minimalista
+- Identidade visual forte com baixo overhead técnico
 
 ---
 
@@ -60,11 +74,24 @@ This project was created to demonstrate:
 
 <div align="center">
 
-| Home | Product |
-|---|---|
-| ![](./assets/images/home-preview.png) | ![](./assets/images/product-preview.png) |
+| Home | Produto |
+|:---:|:---:|
+| ![Preview da home](./assets/images/home-preview.png) | ![Preview do produto](./assets/images/product-preview.png) |
 
 </div>
+
+---
+
+## Funcionalidades
+
+| Categoria | Detalhes |
+|---|---|
+| Navegação | Scroll snap entre seções, animações de revelação com IntersectionObserver |
+| Compras | Filtro dinâmico de produtos, carrinho persistente via `localStorage` |
+| Checkout | Preenchimento automático de endereço com a API do ViaCEP |
+| Conteúdo | Galeria de produtos interativa, carrossel de avaliações, FAQ em acordeão |
+| Feedback | Sistema de notificações toast |
+| Layout | Totalmente responsivo, com abordagem mobile-first |
 
 ---
 
@@ -73,31 +100,18 @@ This project was created to demonstrate:
 ```txt
 HTML5
 CSS3
-Vanilla JavaScript
+JavaScript Vanilla
 LocalStorage API
-ViaCEP API
-````
+API ViaCEP
+```
 
----
-
-## Features
-
-* Scroll snap navigation
-* Dynamic product filtering
-* Persistent shopping cart
-* CEP auto-fill with ViaCEP
-* Product gallery interactions
-* Review carousel
-* FAQ accordion system
-* IntersectionObserver reveal animations
-* Toast notification system
-* Fully responsive layout
+Sem ferramentas de build. Sem gerenciador de pacotes. Sem bundler. Só o navegador.
 
 ---
 
 ## Design System
 
-### Palette
+### Paleta
 
 ```css
 :root {
@@ -111,21 +125,21 @@ ViaCEP API
   --text-muted: #888888;
 
   --accent: #ffffff;
-  --accent-dim: rgba(255,255,255,0.08);
+  --accent-dim: rgba(255, 255, 255, 0.08);
 }
 ```
 
-### Typography
+### Tipografia
 
-| Role    | Font        | Usage                   |
-| ------- | ----------- | ----------------------- |
-| Display | Anton       | Headlines / branding    |
-| Body    | DM Sans     | Interface & readability |
-| Accent  | Great Vibes | Brand signature         |
+| Papel | Fonte | Uso |
+|---|---|---|
+| Display | Anton | Títulos / branding |
+| Corpo | DM Sans | Interface e legibilidade |
+| Destaque | Great Vibes | Assinatura da marca |
 
 ---
 
-## Project Structure
+## Estrutura do Projeto
 
 ```txt
 void-webstore
@@ -156,80 +170,84 @@ void-webstore
 
 ---
 
-## Technical Decisions
+## Decisões Técnicas
 
-| Decision                  | Reason                                         |
-| ------------------------- | ---------------------------------------------- |
-| Vanilla-only architecture | Stronger control and zero abstraction overhead |
-| Single CSS file           | Easier maintenance and styling consistency     |
-| Single JS file            | Centralized logic and lightweight structure    |
-| localStorage cart         | Fast interaction without authentication        |
-| Scroll snap               | Immersive navigation with minimal JS           |
-| No dependencies           | Reduced bloat and improved simplicity          |
+| Decisão | Motivo |
+|---|---|
+| Arquitetura 100% vanilla | Mais controle e zero overhead de abstração |
+| Um único arquivo CSS | Manutenção mais fácil e consistência de estilo |
+| Um único arquivo JS | Lógica centralizada e estrutura enxuta |
+| Carrinho em `localStorage` | Interação rápida sem necessidade de autenticação |
+| Scroll snap | Navegação imersiva com JS mínimo |
+| Zero dependências | Menos peso e mais simplicidade |
 
 ---
 
-## Performance Goals
+## Metas de Performance
 
 ```txt
-• Zero dependencies
-• Lightweight rendering
-• Minimal DOM complexity
-• Responsive-first approach
-• No framework overhead
-• Fast initial load
+• Zero dependências
+• Renderização leve
+• DOM com complexidade mínima
+• Abordagem responsive-first
+• Sem overhead de framework
+• Carregamento inicial rápido
 ```
 
 ---
 
-## Getting Started
+## Como Rodar
 
 ```bash
-# clone repository
+# clone o repositório
 git clone https://github.com/hrsonn/void-webstore.git
 
-# enter project
+# entre na pasta do projeto
 cd void-webstore
 
-# run locally
+# rode localmente — é só abrir
 open index.html
 ```
 
-No build process.
-No package manager.
-No configuration.
+Sem processo de build. Sem gerenciador de pacotes. Sem configuração.
 
 ---
 
-## Future Backlog
+## Próximos Passos
 
-| Module         | Planned Implementation   |
-| -------------- | ------------------------ |
-| Authentication | JWT / OAuth              |
-| Payments       | Mercado Pago integration |
-| Shipping       | Correios API             |
-| Products       | Dynamic CRUD system      |
-| Orders         | Full order pipeline      |
-| Admin          | Metrics dashboard        |
+| Módulo | Implementação Planejada |
+|---|---|
+| Autenticação | JWT / OAuth |
+| Pagamentos | Integração com Mercado Pago |
+| Frete | API dos Correios |
+| Produtos | Sistema CRUD dinâmico |
+| Pedidos | Pipeline completo de pedidos |
+| Admin | Dashboard de métricas |
 
 ---
 
-## Author
+## Licença
 
-Built by **hrsonn**
-Front-end developer focused on clean interfaces,
-minimal systems, and intentional design.
+<!-- Se o projeto tiver uma licença, troque a linha abaixo pelo badge correspondente (ex: MIT, GPL-3.0) e adicione um arquivo LICENSE na raiz do repo. -->
+
+Este projeto atualmente não possui uma licença definida. Todos os direitos reservados ao autor, salvo indicação em contrário.
+
+---
+
+## Autor
+
+Feito por **hrsonn** — desenvolvedor front-end focado em interfaces limpas, sistemas minimalistas e design intencional.
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/@hrsonn-black?style=flat-square\&logo=github)](https://github.com/hrsonn)
+[![GitHub](https://img.shields.io/badge/@hrsonn-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://github.com/hrsonn)
 
 ---
 
 <div align="center">
 
 ```txt
-NO LABELS. NO NOISE. JUST VOID.
+SEM RÓTULOS. SEM RUÍDO. SÓ VOID.
 ```
 
 </div>
