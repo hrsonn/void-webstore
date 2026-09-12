@@ -76,7 +76,7 @@ Este projeto foi criado para demonstrar:
 
 | Home | Produto |
 |:---:|:---:|
-| ![Preview da home](./assets/images/home.png) | ![Preview do produto](./assets/images/product.png) |
+| ![Preview da home](./assets/images/home-preview.png) | ![Preview do produto](./assets/images/product-preview.png) |
 
 </div>
 
@@ -238,9 +238,12 @@ Este projeto atualmente não possui uma licença definida. Todos os direitos res
 
 Feito por **hrsonn** — desenvolvedor front-end focado em interfaces limpas, sistemas minimalistas e design intencional.
 
+Com a colaboração de **vitorjohnny**, que ajudou no desenvolvimento do projeto.
+
 <br>
 
 [![GitHub](https://img.shields.io/badge/@hrsonn-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://github.com/hrsonn)
+[![GitHub](https://img.shields.io/badge/@vitorjohnny-0a0a0a?style=flat-square&logo=github&logoColor=white)](https://github.com/vitorjohnny)
 
 ---
 
